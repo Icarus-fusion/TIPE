@@ -1,3 +1,5 @@
+*<small>README écrit par copilot*
+
 # TIPE
  
 Ce projet est une simulation 2D en Python d'un plasma de fusion nucléaire Deutérium–Tritium (D-T) confiné dans un réacteur de type tokamak. Le projet a été réalisé dans le cadre d'un TIPE.
