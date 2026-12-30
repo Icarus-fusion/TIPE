@@ -7,8 +7,8 @@ Le programme simule un ensemble de particules (D et T) qui se déplacent dans un
 ---
  
 ## Sommaire
- README écrit par copilot
-- [Principe](#principe)README écrit par copilot
+
+- [Principe](#principe)
 - [Modèle physique](#modèle-physique)
 - [Paramètres](#paramètres)
 - [Installation et utilisation](#installation-et-utilisation)
@@ -66,7 +66,7 @@ Les accélérations, vitesses et positions sont mises à jour par la **méthode 
 | `rdt` | `0.5` | Proportion de particules de Deutérium |
 | `T` | `1.5e8` K | Température du plasma |
 | `Taille` | `2e-15` m | Taille d'un atome d'hydrogène |
-| `V_MAX` | `1.5e7` m/s | Vitesse maximale considérée (50 % de c) |
+| `V_MAX` | `1.5e7` m/s | Vitesse maximale considérée (5 % de c) |
 | `N_sub` | `10000` | Nombre de subdivisions pour la courbe des vitesses |
 | `Largueur` × `Hauteur` | `1920 × 620` px | Dimensions du domaine simulé |
  
@@ -85,7 +85,7 @@ Les fichiers de sortie sont écrits dans des chemins **codés en dur**. Avant de
  
 ### Lancement
  
-Le fichier ne contient que des définitions : il faut ajouter un point d'entrée à la fin de `VO.py` pour lancer la simulation.
+Le fichier ne contient que des définitions : il faut ajouter un point d'entrée à la fin de `V20.py` pour lancer la simulation.
  
 ```python
 if __name__ == "__main__":
@@ -95,7 +95,7 @@ if __name__ == "__main__":
 Puis :
  
 ```bash
-python VO.py
+python V20.py
 ```
  
 À chaque fusion, la console affiche le numéro de la fusion et le temps écoulé depuis le début.
@@ -166,6 +166,6 @@ python Traitement_des_donnees.py
 
 ## Continuation
 
-Ce projet est continuié sous le nom [Solaris](https://github.com/Icarus-fusion/Solaris).
+Ce projet est continuié sous le nom [Solaris](https://github.com/Icarus-fusion/Solaris) comme projet personelle pendant mes études.
 
 *README écrit par copilot*
