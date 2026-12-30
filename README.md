@@ -1,5 +1,3 @@
-*<small>README écrit par copilot*
-
 # TIPE
  
 Ce projet est une simulation 2D en Python d'un plasma de fusion nucléaire Deutérium–Tritium (D-T) confiné dans un réacteur de type tokamak. Le projet a été réalisé dans le cadre d'un TIPE.
@@ -9,8 +7,8 @@ Le programme simule un ensemble de particules (D et T) qui se déplacent dans un
 ---
  
 ## Sommaire
- 
-- [Principe](#principe)
+ README écrit par copilot
+- [Principe](#principe)README écrit par copilot
 - [Modèle physique](#modèle-physique)
 - [Paramètres](#paramètres)
 - [Installation et utilisation](#installation-et-utilisation)
@@ -169,3 +167,5 @@ python Traitement_des_donnees.py
 ## Continuation
 
 Ce projet est continuié sous le nom [Solaris](https://github.com/Icarus-fusion/Solaris).
+
+*README écrit par copilot*
